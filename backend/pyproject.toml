@@ -11,8 +11,8 @@ dependencies = [
     "loguru>=0.7.3",
     "nh3>=0.3.7",
     "pydantic-settings>=2.16.4",
-    "sqlmodel>=0.0.47",
-    "uvicorn[standard]>=0.57.0",
+    "sqlmodel>=0.0.51",
+    "uvicorn[standard]>=0.58.0",
 ]
 
 [dependency-groups]
